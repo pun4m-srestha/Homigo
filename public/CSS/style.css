@@ -1,0 +1,223 @@
+/*html,
+body {
+    height: 100%;
+    margin: 0;
+}
+*/
+body {
+    
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    font-weight: 400;
+    flex-direction: column;
+    min-height: 100vh;
+    display: flex;
+}
+
+/*main {
+    flex: 1;
+}*/
+
+
+footer {
+    margin-top: auto;
+}
+
+.container {
+   flex: 1; 
+}
+
+
+.navbar {
+    height : 5rem;
+    background-color: white;
+}
+
+.fa-compass {
+   color: #fe424d;
+   font-size: 2rem;
+
+}
+
+.nav-link {
+    color: #222222 !important;
+}
+
+.f-info-links a{
+    text-decoration: none;
+    color:#222222;
+}
+
+.f-info-links a:hover{
+    text-decoration: underline;
+    
+}
+
+.f-info {
+    height: 8rem;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #ebebeb;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-content: space-evenly;
+}
+
+.f-info-links, .f-info-socials, .f-info-brand {
+    width: 100%;
+    font-size: 1.2rem;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.f-info-socials i{
+    margin-right: 1rem ;
+    font-size: 1.2rem;
+}
+
+/*cards*/
+.card {
+    border: none !important;
+    margin-bottom:2rem ;
+}
+
+.card-img-top {
+    border-radius: 1rem;
+    width: 100% !important;
+    object-fit: cover!important;  
+}
+
+.card-body {
+   padding: 0!important;
+
+}
+
+.cart-text p {
+    font-weight: 400;
+}
+
+.listing-link {
+    text-decoration: none;
+
+}
+
+/*card effect*/
+
+.card-img-overlay {
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+}
+/* new page */
+.add-btn {
+    background-color:#fe424d !important;
+    border: none;
+}
+
+/*edit page */
+
+.edit-btn {
+    background-color:#fe424d !important;
+    border: none!important;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+}
+
+/* show page */
+.show-img {
+    height: 30vh;
+}
+.btns {
+    display: flex;
+}
+
+.show-card {
+    padding-left: 0;
+    padding-left: 0;
+}
+
+.review-card {
+    border-radius: 15px;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.review-card:hover {
+    transform:translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,.15);
+}
+
+.review-card .card-body {
+    display: flex;
+    flex-direction:column;
+}
+
+.review-card form {
+   margin-top: auto;
+   text-align: right; 
+}
+
+
+#map{
+    width:100%;
+    height:400px;
+
+    border-radius:16px;
+
+    overflow:hidden;
+
+    margin-top:1rem;
+
+    margin-bottom:2rem;
+
+    border:1px solid #e5e7eb;
+
+    box-shadow:0 8px 24px rgba(0,0,0,.12);
+}
+
+.map-popup h6{
+    margin:0;
+    font-weight:700;
+}
+
+.map-popup p{
+    margin:6px 0;
+    color:#555;
+}
+
+.map-popup small{
+    color:#888;
+}
+
+@media (max-width:768px){
+
+    #map{
+
+        height:300px;
+
+    }
+
+}
+
+.map-popup h6 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.map-popup p {
+    margin: 0.4rem 0;
+    color: #555;
+}
+
+.map-popup small {
+    color: #888;
+    font-size: 0.8rem;
+}
