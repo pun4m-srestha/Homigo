@@ -1,11 +1,7 @@
 {
-  
-    "engine": {
-  
-      
-    "node": "v22.15.0"
-  
-    },
+    "engines": {
+    "node": "22.x"
+},
   
     "name": "homigo",
   
